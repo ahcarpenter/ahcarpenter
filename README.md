@@ -1,4 +1,4 @@
-building [owlside](https://github.com/getathina/owlside); think of athena's owl, except instead of sitting on your shoulder, it sits on your menu bar.
+building [owlside](https://github.com/getathina/owlside), watches how you work, and shows you a better way when there is one.
 
 prev: [itmatters](https://itmatters.ai), [frontdoor](https://frontdoor.com), maketime (acquired by [xometry](https://xometry.com)).
 
