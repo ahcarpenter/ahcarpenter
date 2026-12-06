@@ -1,4 +1,4 @@
-building [athina](https://github.com/getathina/athina), a live mentor for macos.
+building [owlside](https://github.com/getathina/owlside).
 
 prev: [itmatters](https://itmatters.ai), [frontdoor](https://frontdoor.com), maketime (acquired by [xometry](https://xometry.com)).
 
@@ -6,4 +6,4 @@ recently shipped: [adam](https://github.com/ahcarpenter/adam), [dotfiles](https:
 
 elsewhere: [linkedin](https://www.linkedin.com/in/andrewhcarpenter/).
 
-_last updated: september 29, 2026_
+_last updated: december 6, 2026_
